@@ -1,0 +1,25 @@
+/*
+ * The colors of Islefire's own interface, as tokens of Gốm, for the part
+ * of a page that is the game's: ink, warm paper, and one lamp orange.
+ */
+.world-islefire {
+  color-scheme: dark;
+
+  --background: #0a1822;
+  --foreground: #f6ecd8;
+  --card: #17303e;
+  --card-foreground: #f6ecd8;
+  --primary: #e8873a;
+  --primary-foreground: #0a1822;
+  --secondary: #17303e;
+  --secondary-foreground: #f6ecd8;
+  --muted: #17303e;
+  --muted-foreground: #b9c1bd;
+  --accent: #2b4a59;
+  --accent-foreground: #f6ecd8;
+  --border: #2b4a59;
+  --input: #7f97a2;
+  --ring: #f2bd58;
+
+  --font-game: "Lora", ui-serif, serif;
+}

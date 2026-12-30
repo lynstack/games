@@ -1,0 +1,7 @@
+saveExact: true
+
+# Install only releases at least a day old. The owner's own packages are
+# exempt.
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - "@lynstack/*"

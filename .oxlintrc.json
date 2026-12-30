@@ -1,0 +1,42 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "eslint",
+    "typescript",
+    "unicorn",
+    "oxc",
+    "import",
+    "promise",
+    "react",
+    "jsx-a11y",
+    "nextjs"
+  ],
+  "options": {
+    "typeAware": true,
+    "reportUnusedDisableDirectives": "error"
+  },
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error",
+    "perf": "error"
+  },
+  "rules": {
+    // The automatic runtime imports what JSX needs.
+    "react/react-in-jsx-scope": "off",
+    // For the Pages Router: a root layout of the App Router writes <head>.
+    "nextjs/no-head-element": "off",
+    // node:test runs a test that is declared at the top of a file, and
+    // reports the one that fails: its promise needs no handler.
+    "typescript/no-floating-promises": [
+      "error",
+      {
+        "allowForKnownSafeCalls": [
+          { "from": "package", "package": "node:test", "name": ["test"] }
+        ]
+      }
+    ],
+    // A document imports its stylesheets for what they do to the page.
+    "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }]
+  },
+  "ignorePatterns": [".next", "out", "next-env.d.ts"]
+}

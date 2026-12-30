@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "@lynstack/gom-react/styles.css";
+@import "@lynstack/gom-react/themes/jade.css";
+@import "./games/islefire/world.css";
+
+@theme {
+  /* The name and the headings of a game, in its own typeface where it has one. */
+  --font-game: var(--font-sans);
+}
+
+@layer base {
+  /* A link to a part of the page glides there, for who has not asked for less motion. */
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}

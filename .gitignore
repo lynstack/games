@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.vscode/
+.claude/
+*.swp
+
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.log
+*.tsbuildinfo
