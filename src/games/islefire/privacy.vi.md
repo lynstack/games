@@ -1,12 +1,35 @@
 # Islefire: chính sách quyền riêng tư
 
-<time dateTime="2026-12-27">27 tháng 12, 2026</time>
+<time dateTime="2026-12-30">30 tháng 12, 2026</time>
 
-Islefire là trò chơi của Lynstack. Bạn không cần tài khoản, và chúng tôi không nhận hay lưu dữ liệu nào về bạn. Trên iPhone và iPad, trò chơi có thể hiện quảng cáo của Google, và Google có thu thập dữ liệu. Bản Mac không có quảng cáo và không gửi gì đi.
+Islefire là trò chơi của Lynstack. Bạn không cần tài khoản, và chúng tôi không bao giờ hỏi tên bạn. Trò chơi gửi những gì, và gửi cho ai:
+
+- **Điện thoại và máy tính bảng Android**: thống kê cách chơi, bạn tắt được, và thành tích của bạn nếu bạn dùng Google Play Games. Không có quảng cáo.
+- **iPhone và iPad**: quảng cáo của Google, và Google tự thu thập dữ liệu. Thống kê và Game Center có từ phiên bản sau 1.0.
+- **Mac**: không gửi gì.
 
 ## Những gì nằm trên máy bạn
 
 Tiến trình chơi và cài đặt chỉ lưu trên máy bạn. Chúng nằm trong bản sao lưu thiết bị của riêng bạn, nếu bạn có sao lưu. Bạn có thể xóa tiến trình trong _Cài đặt > Trò chơi_; xóa trò chơi là xóa hết.
+
+## Thống kê trên điện thoại và máy tính bảng
+
+Để biết trò chơi quá khó, quá dễ hay bị lỗi ở đâu, chúng tôi thống kê cách chơi. Dịch vụ GameAnalytics làm việc này cho chúng tôi. Dịch vụ này nhận được:
+
+- bạn chơi lúc nào và bao lâu, vào, thắng, thua hay rời đảo nào
+- tàu, vũ khí và nâng cấp của bạn, xu kiếm được và đã tiêu, trang đã mở và nút đã bấm
+- lỗi của trò chơi
+- loại máy, hệ điều hành và ngôn ngữ của máy, phiên bản trò chơi
+- vị trí gần đúng của bạn (quốc gia, vùng và thành phố), ước lượng từ địa chỉ IP
+- một mã ngẫu nhiên do trò chơi tự tạo cho việc này, và mã mà hệ điều hành cấp chung cho các ứng dụng của cùng một nhà phát triển: app set ID trên Android, identifier for vendors trên iPhone và iPad. Cả hai đều không phải mã quảng cáo
+
+Chúng tôi chỉ dùng dữ liệu này để cải thiện trò chơi, không dùng cho quảng cáo và không bán. GameAnalytics có thể dùng số liệu tổng hợp, không cho biết ai là ai, để cải thiện dịch vụ của họ. Họ có thể xử lý dữ liệu ngoài nước bạn, kể cả ở Hoa Kỳ. Xem [thông báo quyền riêng tư của GameAnalytics](https://www.gameanalytics.com/trust/privacy-notice) (tiếng Anh).
+
+## Thành tích và điểm số
+
+Nếu bạn đăng nhập Google Play Games trên Android, hoặc Game Center trên iPhone và iPad, trò chơi gửi thành tích và điểm số của bạn tới đó. Google hoặc Apple lưu chúng cùng tài khoản của bạn, và cài đặt của bạn ở đó quyết định ai xem được. Chúng tôi không lấy tên, địa chỉ email hay danh sách bạn bè của bạn từ đó.
+
+Trên Android, phần mềm của Google cho việc này chạy cùng lúc với trò chơi. Nó còn gửi cho Google dữ liệu kỹ thuật về hoạt động của chính nó, và nút tắt thống kê không thay đổi điều đó. Xem [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi) và [trang của Apple về Game Center và quyền riêng tư](https://www.apple.com/legal/privacy/data/vi/game-center/).
 
 ## Quảng cáo trên iPhone và iPad
 
@@ -19,11 +42,19 @@ Bạn có thể chọn xem một video quảng cáo để nhận xu, hoặc đ�
 
 Google dùng dữ liệu này để hiển thị và đo lường quảng cáo, và để chống gian lận. Trò chơi yêu cầu Google không cá nhân hóa quảng cáo. Trò chơi không theo dõi bạn qua các ứng dụng và trang web khác, và iOS không đưa mã quảng cáo của bạn cho Google. Xem thêm [cách Google dùng dữ liệu từ ứng dụng có dịch vụ của Google](https://policies.google.com/technologies/partner-sites?hl=vi) và [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi).
 
+## Dữ liệu được bảo vệ ra sao, và lưu bao lâu
+
+- Thống kê, thành tích và điểm số được mã hóa khi gửi đi.
+- GameAnalytics lưu từng sự kiện tối đa 12 tháng, và chỉ lưu địa chỉ IP ở dạng rút gọn, tối đa 30 ngày. Sau đó chỉ còn số liệu tổng hợp, không cho biết ai là ai.
+- Thành tích và điểm số nằm ở Google hoặc Apple cho đến khi bạn xóa chúng ở đó.
+
 ## Lựa chọn của bạn
 
-- Ở nơi luật yêu cầu sự đồng ý, như Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, trò chơi hỏi bạn trước khi tải bất kỳ quảng cáo nào. Bạn có thể đổi câu trả lời trong _Cài đặt > Trò chơi > Tùy chọn quảng cáo_.
-- Bạn có thể chơi trọn trò chơi mà không xem quảng cáo, và không cần mạng.
-- Tùy nơi bạn sống, bạn có thể có quyền xem, sửa hoặc xóa dữ liệu về mình, hoặc phản đối việc sử dụng. Chúng tôi không giữ dữ liệu nào như vậy. Với dữ liệu do Google giữ, hãy dùng [phần quản lý quyền riêng tư của Google](https://myaccount.google.com/data-and-privacy).
+- **Thống kê**: bật hoặc tắt trong _Cài đặt > Trò chơi > Thống kê_. Ở Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, thống kê tắt cho đến khi bạn đồng ý. Khi bạn tắt, trò chơi không gửi thống kê nữa và bỏ mã ngẫu nhiên của nó.
+- **Quảng cáo**: ở nơi luật yêu cầu sự đồng ý, như Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, trò chơi hỏi bạn trước khi tải bất kỳ quảng cáo nào. Bạn có thể đổi câu trả lời trong _Cài đặt > Trò chơi > Tùy chọn quảng cáo_.
+- **Thành tích**: đăng xuất khỏi Google Play Games hoặc Game Center, hoặc xóa dữ liệu của bạn ở đó: với Google, trong [hồ sơ Play Games của bạn](https://play.google.com/games/profile).
+- Bạn có thể chơi trọn trò chơi mà không xem quảng cáo, không đăng nhập, và không cần mạng.
+- Tùy nơi bạn sống, bạn có thể có quyền xem, sửa hoặc xóa dữ liệu về mình, hoặc phản đối việc sử dụng. Hãy viết cho chúng tôi. Thống kê không có tên hay địa chỉ email, nên có thể chúng tôi không biết phần nào là của bạn. Với dữ liệu do Google giữ, hãy dùng [phần quản lý quyền riêng tư của Google](https://myaccount.google.com/data-and-privacy).
 
 ## Trẻ em
 

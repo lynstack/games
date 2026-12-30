@@ -1,12 +1,35 @@
 # Islefire: privacy policy
 
-<time dateTime="2026-12-27">27 December 2026</time>
+<time dateTime="2026-12-30">30 December 2026</time>
 
-Islefire is a game by Lynstack. You need no account, and we do not receive or store any data about you. On iPhone and iPad the game can show ads by Google, which does collect data. The Mac version has no ads and sends nothing.
+Islefire is a game by Lynstack. You need no account, and we never ask for your name. This is what the game sends, and to whom:
+
+- **Android phones and tablets**: statistics about how the game is played, which you can turn off, and your achievements, if you use Google Play Games. There are no ads.
+- **iPhone and iPad**: ads by Google, which collects data of its own. Statistics and Game Center come with the version after 1.0.
+- **Mac**: nothing.
 
 ## What stays on your device
 
 Your progress and settings are saved on your device only. They are part of your own device backup if you make one. You can erase your progress in _Settings > Game_; deleting the game removes everything.
+
+## Statistics on phones and tablets
+
+To see where the game is too hard, too easy or broken, we count how it is played. The service GameAnalytics does this for us. It receives:
+
+- when and how long you play, which islands you begin, win, lose or leave
+- your ship, weapon and upgrades, coins earned and spent, pages opened and buttons pressed
+- errors of the game
+- the model, system and language of your device, and the version of the game
+- your approximate location (country, region and city), estimated from your IP address
+- a random ID that the game makes up for this, and the ID that your system gives to all apps of one developer: the app set ID on Android, the identifier for vendors on iPhone and iPad. Neither is your advertising ID
+
+We use this only to improve the game, never for ads, and we don't sell it. GameAnalytics may use totals that identify nobody to improve its own service. It may process the data outside your country, also in the United States. See [the privacy notice of GameAnalytics](https://www.gameanalytics.com/trust/privacy-notice).
+
+## Achievements and scores
+
+If you are signed in to Google Play Games on Android, or to Game Center on iPhone and iPad, the game sends your achievements and scores there. Google or Apple keeps them with your account there, and your settings there decide who can see them. We don't collect your name, email address or list of friends from them.
+
+On Android, Google's software for this starts with the game. It also sends Google technical data about how it runs, and the switch for statistics does not change that. See [Google's privacy policy](https://policies.google.com/privacy) and [Apple's page about Game Center and privacy](https://www.apple.com/legal/privacy/data/en/game-center/).
 
 ## Ads on iPhone and iPad
 
@@ -19,11 +42,19 @@ You can choose to watch a video ad for coins, or to go on after a defeat. No ad 
 
 Google uses this to show and measure ads, and to prevent fraud. The game asks Google not to personalise ads. It does not track you across other apps and websites, and iOS does not give Google your advertising identifier. See [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites) and [Google's privacy policy](https://policies.google.com/privacy).
 
+## How data is protected, and how long it is kept
+
+- Statistics, achievements and scores are encrypted on their way.
+- GameAnalytics keeps single events for up to 12 months, and your IP address only in a shortened form, for up to 30 days. After that, only totals remain, which identify nobody.
+- Achievements and scores stay with Google or Apple until you delete them there.
+
 ## Your choices
 
-- Where the law requires consent, such as in the European Economic Area, the United Kingdom and Switzerland, the game asks you before it loads any ad. You can change your answer in _Settings > Game > Ad choices_.
-- You can play the whole game without watching an ad, and without a network connection.
-- Depending on where you live, you may have the right to see, correct or delete data about you, or to object to its use. We hold no such data. For data held by Google, use [Google's privacy controls](https://myaccount.google.com/data-and-privacy).
+- **Statistics**: turn them on or off in _Settings > Game > Statistics_. In the European Economic Area, the United Kingdom and Switzerland they stay off until you allow them. When you turn them off, the game sends no more of them and forgets its random ID.
+- **Ads**: where the law requires consent, such as in the European Economic Area, the United Kingdom and Switzerland, the game asks you before it loads any ad. You can change your answer in _Settings > Game > Ad choices_.
+- **Achievements**: sign out of Google Play Games or Game Center, or delete your data there: for Google in [your Play Games profile](https://play.google.com/games/profile).
+- You can play the whole game without watching an ad, without signing in, and without a network connection.
+- Depending on where you live, you may have the right to see, correct or delete data about you, or to object to its use. Write to us for that. The statistics hold no name or email address, so we may not be able to tell which are yours. For data held by Google, use [Google's privacy controls](https://myaccount.google.com/data-and-privacy).
 
 ## Children
 
