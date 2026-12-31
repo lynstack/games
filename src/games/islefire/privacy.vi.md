@@ -4,8 +4,8 @@
 
 Islefire là trò chơi của Lynstack. Bạn không cần tài khoản, và chúng tôi không bao giờ hỏi tên bạn. Trò chơi gửi những gì, và gửi cho ai:
 
-- **Điện thoại và máy tính bảng Android**: thống kê cách chơi, bạn tắt được, thành tích của bạn nếu bạn dùng Google Play Games, và quảng cáo của Google, Google tự thu thập dữ liệu cho phần này.
-- **iPhone và iPad**: thống kê cách chơi, bạn tắt được, thành tích và điểm số của bạn nếu bạn dùng Game Center, và quảng cáo của Google, Google tự thu thập dữ liệu cho phần này.
+- **Điện thoại và máy tính bảng Android**: thống kê cách chơi, bạn tắt được, thành tích của bạn nếu bạn dùng Google Play Games, và quảng cáo của Google, Google tự thu thập dữ liệu cho phần này. Các phiên bản sau 1.0 còn hỏi Google Play xem có bản mới không.
+- **iPhone và iPad**: thống kê cách chơi, bạn tắt được, thành tích và điểm số của bạn nếu bạn dùng Game Center, và quảng cáo của Google, Google tự thu thập dữ liệu cho phần này. Các phiên bản sau 1.0 còn hỏi App Store xem có bản mới không.
 - **Mac**: không gửi gì.
 
 ## Những gì nằm trên máy bạn
@@ -51,6 +51,15 @@ Bạn có thể chọn xem một video quảng cáo để nhận xu, nhận khi�
 - dữ liệu về sự cố, hiệu năng và kỹ thuật khác của phần mềm quảng cáo của Google
 
 Google dùng dữ liệu này để hiển thị và đo lường quảng cáo, và để chống gian lận. Trò chơi yêu cầu Google không cá nhân hóa quảng cáo. Trò chơi không theo dõi bạn qua các ứng dụng và trang web khác, và không xin thiết bị mã quảng cáo của bạn, nên cả Android lẫn iOS đều không đưa mã này cho Google qua trò chơi. Xem thêm [cách Google dùng dữ liệu từ ứng dụng có dịch vụ của Google](https://policies.google.com/technologies/partner-sites?hl=vi) và [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi).
+
+## Báo có bản mới trên điện thoại và máy tính bảng
+
+Các phiên bản sau 1.0 hỏi cửa hàng ứng dụng xem có bản mới không, để báo cho bạn. Trò chơi hỏi khi mở lên và khi bạn trở về bến cảng sau trận đấu, nhiều nhất một lần mỗi giờ. Câu hỏi được mã hóa khi gửi đi, và chúng tôi không nhận được gì từ đó.
+
+- **iPhone và iPad**: trò chơi đọc danh sách ứng dụng công khai của Apple. Apple thấy địa chỉ IP của bạn và thông tin kỹ thuật luôn đi kèm khi gửi yêu cầu, như phiên bản của trò chơi và của hệ điều hành. Xem [chính sách quyền riêng tư của Apple](https://www.apple.com/legal/privacy/vn/).
+- **Android**: phần mềm của Google hỏi Google Play. Google nhận được phiên bản của trò chơi và thông tin về thiết bị. Xem [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi).
+
+Không có nút tắt riêng cho việc này. Khi không có mạng, trò chơi không gửi gì và vẫn chơi được bình thường.
 
 ## Dữ liệu được bảo vệ ra sao, và lưu bao lâu
 

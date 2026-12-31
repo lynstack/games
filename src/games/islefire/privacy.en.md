@@ -4,8 +4,8 @@
 
 Islefire is a game by Lynstack. You need no account, and we never ask for your name. This is what the game sends, and to whom:
 
-- **Android phones and tablets**: statistics about how the game is played, which you can turn off, your achievements, if you use Google Play Games, and ads by Google, which collects data of its own.
-- **iPhone and iPad**: statistics about how the game is played, which you can turn off, your achievements and scores, if you use Game Center, and ads by Google, which collects data of its own.
+- **Android phones and tablets**: statistics about how the game is played, which you can turn off, your achievements, if you use Google Play Games, and ads by Google, which collects data of its own. Versions after 1.0 also ask Google Play whether there is a newer version.
+- **iPhone and iPad**: statistics about how the game is played, which you can turn off, your achievements and scores, if you use Game Center, and ads by Google, which collects data of its own. Versions after 1.0 also ask the App Store whether there is a newer version.
 - **Mac**: nothing.
 
 ## What stays on your device
@@ -51,6 +51,15 @@ You can choose to watch a video ad for coins, for a shield, or to go on after a 
 - crash, performance and other technical data of Google's ad software
 
 Google uses this to show and measure ads, and to prevent fraud. The game asks Google not to personalise ads. It does not track you across other apps and websites, and does not ask your device for your advertising ID, so neither Android nor iOS gives it to Google through the game. See [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites) and [Google's privacy policy](https://policies.google.com/privacy).
+
+## News of a newer version on phones and tablets
+
+Versions after 1.0 ask the store whether there is a newer version, so that the game can tell you. It asks when it starts and when you come back to the harbour after a battle, at most once an hour. The question is encrypted on its way, and we receive nothing from it.
+
+- **iPhone and iPad**: the game reads Apple's public list of apps. Apple sees your IP address and the technical data that goes with any request, such as the version of the game and of the system. See [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+- **Android**: Google's software asks Google Play. Google receives the version of the game and facts about your device. See [Google's privacy policy](https://policies.google.com/privacy).
+
+There is no separate switch for this. Without a network the game sends nothing and plays on as usual.
 
 ## How data is protected, and how long it is kept
 
