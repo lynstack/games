@@ -1,10 +1,10 @@
 # Islefire: privacy policy
 
-<time dateTime="2026-12-30">30 December 2026</time>
+<time dateTime="2026-12-31">31 December 2026</time>
 
 Islefire is a game by Lynstack. You need no account, and we never ask for your name. This is what the game sends, and to whom:
 
-- **Android phones and tablets**: statistics about how the game is played, which you can turn off, and your achievements, if you use Google Play Games. There are no ads.
+- **Android phones and tablets**: statistics about how the game is played, which you can turn off, your achievements, if you use Google Play Games, and ads by Google, which collects data of its own.
 - **iPhone and iPad**: ads by Google, which collects data of its own. Statistics and Game Center come with the version after 1.0.
 - **Mac**: nothing.
 
@@ -31,22 +31,23 @@ If you are signed in to Google Play Games on Android, or to Game Center on iPhon
 
 On Android, Google's software for this starts with the game. It also sends Google technical data about how it runs, and the switch for statistics does not change that. See [Google's privacy policy](https://policies.google.com/privacy) and [Apple's page about Game Center and privacy](https://www.apple.com/legal/privacy/data/en/game-center/).
 
-## Ads on iPhone and iPad
+## Ads on phones and tablets
 
-You can choose to watch a video ad for coins, or to go on after a defeat. No ad plays unless you press its button. The ads come from Google AdMob, which loads them ahead of time. Google therefore receives data even if you never watch one:
+You can choose to watch a video ad for coins, for a shield, or to go on after a defeat. No ad plays unless you press its button. The ads come from Google AdMob, which loads them ahead of time. Google therefore receives data even if you never watch one:
 
 - your IP address, from which your rough location can be estimated
 - identifiers for your device or this app
 - how you interact with ads, and which ads were shown
 - crash, performance and other technical data of Google's ad software
 
-Google uses this to show and measure ads, and to prevent fraud. The game asks Google not to personalise ads. It does not track you across other apps and websites, and iOS does not give Google your advertising identifier. See [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites) and [Google's privacy policy](https://policies.google.com/privacy).
+Google uses this to show and measure ads, and to prevent fraud. The game asks Google not to personalise ads. It does not track you across other apps and websites, and does not ask your device for your advertising ID, so neither Android nor iOS gives it to Google through the game. See [how Google uses data from apps that use its services](https://policies.google.com/technologies/partner-sites) and [Google's privacy policy](https://policies.google.com/privacy).
 
 ## How data is protected, and how long it is kept
 
-- Statistics, achievements and scores are encrypted on their way.
+- Statistics, achievements, scores and the data of Google's ad software are encrypted on their way.
 - GameAnalytics keeps single events for up to 12 months, and your IP address only in a shortened form, for up to 30 days. After that, only totals remain, which identify nobody.
 - Achievements and scores stay with Google or Apple until you delete them there.
+- How long Google keeps the data about ads is in [Google's privacy policy](https://policies.google.com/privacy).
 
 ## Your choices
 

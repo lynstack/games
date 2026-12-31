@@ -1,10 +1,10 @@
 # Islefire: chính sách quyền riêng tư
 
-<time dateTime="2026-12-30">30 tháng 12, 2026</time>
+<time dateTime="2026-12-31">31 tháng 12, 2026</time>
 
 Islefire là trò chơi của Lynstack. Bạn không cần tài khoản, và chúng tôi không bao giờ hỏi tên bạn. Trò chơi gửi những gì, và gửi cho ai:
 
-- **Điện thoại và máy tính bảng Android**: thống kê cách chơi, bạn tắt được, và thành tích của bạn nếu bạn dùng Google Play Games. Không có quảng cáo.
+- **Điện thoại và máy tính bảng Android**: thống kê cách chơi, bạn tắt được, thành tích của bạn nếu bạn dùng Google Play Games, và quảng cáo của Google, Google tự thu thập dữ liệu cho phần này.
 - **iPhone và iPad**: quảng cáo của Google, và Google tự thu thập dữ liệu. Thống kê và Game Center có từ phiên bản sau 1.0.
 - **Mac**: không gửi gì.
 
@@ -31,22 +31,23 @@ Nếu bạn đăng nhập Google Play Games trên Android, hoặc Game Center tr
 
 Trên Android, phần mềm của Google cho việc này chạy cùng lúc với trò chơi. Nó còn gửi cho Google dữ liệu kỹ thuật về hoạt động của chính nó, và nút tắt thống kê không thay đổi điều đó. Xem [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi) và [trang của Apple về Game Center và quyền riêng tư](https://www.apple.com/legal/privacy/data/vi/game-center/).
 
-## Quảng cáo trên iPhone và iPad
+## Quảng cáo trên điện thoại và máy tính bảng
 
-Bạn có thể chọn xem một video quảng cáo để nhận xu, hoặc để chơi tiếp sau khi thua. Quảng cáo chỉ chạy khi bạn bấm nút. Quảng cáo đến từ Google AdMob và được tải sẵn từ trước. Vì vậy Google nhận được dữ liệu cả khi bạn không xem quảng cáo nào:
+Bạn có thể chọn xem một video quảng cáo để nhận xu, nhận khiên, hoặc để chơi tiếp sau khi thua. Quảng cáo chỉ chạy khi bạn bấm nút. Quảng cáo đến từ Google AdMob và được tải sẵn từ trước. Vì vậy Google nhận được dữ liệu cả khi bạn không xem quảng cáo nào:
 
 - địa chỉ IP, từ đó ước lượng được vị trí gần đúng
 - mã nhận dạng của thiết bị hoặc của ứng dụng này
 - cách bạn tương tác với quảng cáo, và quảng cáo nào đã hiện
 - dữ liệu về sự cố, hiệu năng và kỹ thuật khác của phần mềm quảng cáo của Google
 
-Google dùng dữ liệu này để hiển thị và đo lường quảng cáo, và để chống gian lận. Trò chơi yêu cầu Google không cá nhân hóa quảng cáo. Trò chơi không theo dõi bạn qua các ứng dụng và trang web khác, và iOS không đưa mã quảng cáo của bạn cho Google. Xem thêm [cách Google dùng dữ liệu từ ứng dụng có dịch vụ của Google](https://policies.google.com/technologies/partner-sites?hl=vi) và [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi).
+Google dùng dữ liệu này để hiển thị và đo lường quảng cáo, và để chống gian lận. Trò chơi yêu cầu Google không cá nhân hóa quảng cáo. Trò chơi không theo dõi bạn qua các ứng dụng và trang web khác, và không xin thiết bị mã quảng cáo của bạn, nên cả Android lẫn iOS đều không đưa mã này cho Google qua trò chơi. Xem thêm [cách Google dùng dữ liệu từ ứng dụng có dịch vụ của Google](https://policies.google.com/technologies/partner-sites?hl=vi) và [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi).
 
 ## Dữ liệu được bảo vệ ra sao, và lưu bao lâu
 
-- Thống kê, thành tích và điểm số được mã hóa khi gửi đi.
+- Thống kê, thành tích, điểm số và dữ liệu của phần mềm quảng cáo của Google được mã hóa khi gửi đi.
 - GameAnalytics lưu từng sự kiện tối đa 12 tháng, và chỉ lưu địa chỉ IP ở dạng rút gọn, tối đa 30 ngày. Sau đó chỉ còn số liệu tổng hợp, không cho biết ai là ai.
 - Thành tích và điểm số nằm ở Google hoặc Apple cho đến khi bạn xóa chúng ở đó.
+- Google lưu dữ liệu về quảng cáo bao lâu thì ghi trong [chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi).
 
 ## Lựa chọn của bạn
 
